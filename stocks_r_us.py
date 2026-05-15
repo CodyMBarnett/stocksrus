@@ -516,16 +516,17 @@ def settings():
 @ui.page('/info')
 def info():
     touch_up()
+    back_R = '\u1d19'
 
     with ui.row().classes('w-full items-start justify-between'):
 
         # LEFT SIDE (text)
         with ui.column().classes('w-1/2'):
             ui.markdown(
-                """
-Stocks ‘R Us was created by Tom Abronowitz (2009) and Cody Barnett (2009) at the conclusion of an intense 3-trimester coding for object oriented programming course...
+                f"""
+<b>Stocks <span style="font-size: 1.5em;">{back_R}</span> Us</b> was created by Tom A. (2009) and Cody B. (2009) at the conclusion of an intense 3-trimester coding for object oriented programming course...
 
-The program features sophisticated methods by which investors and connoisseurs of the Stock Market can immerse themselves in live statistics... For complaints regarding the app, please reach out to Bill Montana. 
+The program features sophisticated methods by which investors and connoisseurs of the Stock Market can immerse themselves in live statistics... For complaints regarding the app, please reach out to these fine young developers. 
                 """
             ).style(
                 "background-color: black; color: rgb(146, 220, 229); "
